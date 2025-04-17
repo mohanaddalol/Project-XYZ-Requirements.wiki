@@ -1,0 +1,5 @@
+1. What have you learned about managing requirements collaboratively?
+I learned how to break down project requirements into smaller, trackable tasks using GitHub. I saw how useful it is to manage everything in one place — using the Wiki for documentation, Issues for tasks, Labels for priority, and the Project board for tracking progress. It helped me understand how teams can stay organized and on the same page when working together.
+
+2. Challenges faced using GitHub as a requirement tool
+At first, I didn’t know how to use features like labels and boards. It was confusing to find where to create or add things. But after exploring and practicing step by step, it became easier. The hardest part was linking issues to the board, but now I feel more confident using GitHub for planning, not just coding.
